@@ -1,0 +1,7 @@
+fastapi
+python-decouple
+gunicorn
+uvicorn
+pydantic
+pytest
+httpx
